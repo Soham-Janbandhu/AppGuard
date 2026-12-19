@@ -68,7 +68,7 @@ class MainActivity : AppCompatActivity() {
         val accOn = enabledServices.contains(packageName)
         val overlayOn = Settings.canDrawOverlays(this)
         tvStatus.text = "Accessibility: " + (if (accOn) "ON" else "OFF (required)") +
-            "   |   Overlay: " + (if (overlayOn) "ON" else "OFF (recommended)")
+            "   |   Overlay: " + (if (overlayOn) "ON" else "OFF (required)")
     }
 
     private fun loadApps() {

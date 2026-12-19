@@ -13,5 +13,5 @@ Asks "Yes / No" before selected apps are allowed to open (Android, Kotlin).
 ## First-time setup in the app
 1. Tap "1. Accessibility" and turn on App Guard.
    (If greyed out: Settings -> Apps -> App Guard -> three dots -> Allow restricted settings.)
-2. Tap "2. Overlay" and allow "Display over other apps".
+2. Tap "2. Overlay" and allow "Display over other apps". This is required so the confirmation appears over the protected app. Yes leaves that app open. No closes it and returns to the device home screen.
 3. Tick the apps to protect, edit the message ({app} = app name), tap Save message.
