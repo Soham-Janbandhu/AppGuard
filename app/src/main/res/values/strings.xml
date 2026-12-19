@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">App Guard</string>
+    <string name="accessibility_description">Detects which app is opened so App Guard can ask for confirmation before protected apps open. It does not read or store any screen content.</string>
+</resources>

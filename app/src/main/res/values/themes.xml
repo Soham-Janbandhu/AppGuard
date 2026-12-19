@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.AppGuard" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.AppGuard.Transparent" parent="Theme.AppGuard">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>
